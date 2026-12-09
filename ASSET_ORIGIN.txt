@@ -1,0 +1,19 @@
+All photographs in assets/images were extracted from the supplied Baker Kiryowa Photography PDF.
+camera-portrait-monochrome.jpg
+community-gathering.jpg
+cultural-dance-one.jpg
+cultural-dance-two.jpg
+event-crowd.jpg
+event-monochrome.jpg
+film-production.jpg
+fire-performance.jpg
+group-portrait.jpg
+hero-baker-camera.jpg
+karting-scene.jpg
+lakeside-landscape.jpg
+live-moment.jpg
+misty-road.jpg
+people-in-garden.jpg
+portrait-session.jpg
+river-scene.jpg
+source-of-the-nile-hotel.jpg
